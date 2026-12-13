@@ -1,12 +1,12 @@
 {
   "repository": "https://github.com/CZPavel/codex-skill-pekat-vision",
-  "commit": "73d4c61b515884a7de94ba18a84aa891c1c55ea1",
+  "commit": "9509fc0115471fc753b81e4d8c6ef7234005c24d",
   "license": "MIT",
   "files": [
     {
       "source": ".github/skills/pekat-vision/SKILL.md",
       "destination": "plugins/pekat-assistant/skills/pekat-vision/SKILL.md",
-      "sha256": "416a1cd93921bc31d0ff0a91da723a9086e42a0b1d0f79256d11f5cda368d521"
+      "sha256": "cf88e7b0179c60b32642cddd81c75666621523781e5f7c311857b7f894756e82"
     },
     {
       "source": ".github/skills/pekat-vision/agents/openai.yaml",
@@ -66,12 +66,12 @@
     {
       "source": ".github/skills/pekat-vision/references/module-format.md",
       "destination": "plugins/pekat-assistant/skills/pekat-vision/references/module-format.md",
-      "sha256": "f381b5874e186a5e4a8312c37ea867080bf83430d13654359af691ae9ea9f6d7"
+      "sha256": "daac02c435e9bbf23ce5ebf014df250f69342304647b43e7dcec2c130db836d1"
     },
     {
       "source": ".github/skills/pekat-vision/references/module_spec.schema.json",
       "destination": "plugins/pekat-assistant/skills/pekat-vision/references/module_spec.schema.json",
-      "sha256": "52320ee6ef2af72e5800b4c2b3378717c4eb05bffd33493d0d7c853be8c65a57"
+      "sha256": "65f323a16e18b22219d558de72aeebc121886be04fa5d9d6cfbc899a12b0352e"
     },
     {
       "source": ".github/skills/pekat-vision/references/project-diagnostics.md",
@@ -156,7 +156,7 @@
     {
       "source": ".github/skills/pekat-vision/scripts/generate_code_module.py",
       "destination": "plugins/pekat-assistant/skills/pekat-vision/scripts/generate_code_module.py",
-      "sha256": "b9b05790b583737f635e0b44049ed17fd3b5e0570eac64efc72000da44a88d53"
+      "sha256": "204e991f36e6d8c86fca4151ad44e2d5c20eade42bf222bdfd4cc29171acdfd8"
     },
     {
       "source": ".github/skills/pekat-vision/scripts/industrial_io_guard.py",
@@ -256,7 +256,7 @@
     {
       "source": "tests/test_module_format.py",
       "destination": "tests/offline/test_module_format.py",
-      "sha256": "cf46bf0775353f4820c12f145df483aff0e4f460e8bfd5cc163fd8fccfe26e33"
+      "sha256": "bed457c9001a908f4b7bf51fb562a9778e317fd99491d2ab4effa7ca367ccb50"
     },
     {
       "source": "tests/test_parallelism_guidance.py",
@@ -286,7 +286,7 @@
     {
       "source": "tests/test_rc14_guidance.py",
       "destination": "tests/offline/test_rc14_guidance.py",
-      "sha256": "6cdcd4f5128c36911223dcc64980f8db5cd2e87763e9a3ef117b000ac2862bb7"
+      "sha256": "8c2318e38a8cc80c4af44c6c3cc9e63869d220797532fcfa2fc67dbde2c7dca8"
     },
     {
       "source": "tests/test_rest_api_client_demo.py",
