@@ -1,4 +1,4 @@
-# PEKAT Assistant 0.3.0
+# PEKAT Assistant 0.3.2
 
 Portable desktop plugin: PEKAT engineering knowledge, supplied-file diagnostics,
 Code/PTool/PModule generation and an optional read-only installed-Core adapter.

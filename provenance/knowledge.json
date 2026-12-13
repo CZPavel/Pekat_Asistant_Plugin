@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/CZPavel/PEKAT-Assistant",
-  "source_commit": "61674e67e9e42a7752686467073dd5dec09d878e",
+  "source_commit": "7f0c246783ee04bda2ae9321a07ebb27167b601d",
   "source_license": "Apache-2.0",
   "note": "Hashes identify upstream source files; the router was subsequently adapted. References retained without modification. New documentation is Apache-2.0.",
   "files": [
@@ -67,13 +67,13 @@
     {
       "source_path": "plugins/pekat-assistant/skills/pekat-assistant/references/docs/VERSION_MATRIX.md",
       "destination_path": "plugins/pekat-assistant/skills/pekat-assistant/references/docs/VERSION_MATRIX.md",
-      "sha256": "ba41c3a58be33d5d42eae5063302be3a8ba26ea48dac880e4837cc22a4293566",
+      "sha256": "5ab6c22ee5b8c3209e6cc33bdca702ba17dd811009e61d58df9d24c6fd05f396",
       "treatment": "copied unchanged"
     },
     {
       "source_path": "plugins/pekat-assistant/skills/pekat-assistant/references/docs/VERSION_SUPPORT.md",
       "destination_path": "plugins/pekat-assistant/skills/pekat-assistant/references/docs/VERSION_SUPPORT.md",
-      "sha256": "af21d102f6b251426962da8f8b669c600dd483df66897f7c2d772948ef7250ab",
+      "sha256": "5a2c3c567637d2dd1ad11f8348df9581cf7ad4c97c341f5aa76ca11d27fa9257",
       "treatment": "copied unchanged"
     },
     {
@@ -229,7 +229,7 @@
     {
       "source_path": "plugins/pekat-assistant/skills/pekat-assistant/references/knowledge/assistant/VERSION_ROUTING.md",
       "destination_path": "plugins/pekat-assistant/skills/pekat-assistant/references/knowledge/assistant/VERSION_ROUTING.md",
-      "sha256": "b9e932373fcf7e3ebcc4fa03feeac6aff71be5070ef99d1eaef9bac120df11c8",
+      "sha256": "bfebb8f6800e27836dbe1275f28ce645891978f26681b73709252373ff146cb8",
       "treatment": "copied unchanged"
     },
     {

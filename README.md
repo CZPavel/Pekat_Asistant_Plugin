@@ -4,6 +4,8 @@ The v0.3.0 functional baseline was publicly validated and locally installed. A f
 chat used the installed skills and an actual bundled tool; see the scoped
 [acceptance evidence](docs/VALIDATION.md). GPT account migration remains partial.
 
+Version 0.3.2 supports offline Code file generation for official 4.0.4 and the unofficial 4.2.0 test prerelease. It preserves the target version with or without a Form. See [version support](docs/VERSION_SUPPORT.md). Exact-target validation remains necessary.
+
 Version 0.3.1 includes the original icon from the companion PEKAT Assistant desktop application. Update the installed plugin to refresh its branding.
 
 A standalone public plugin for PEKAT VISION engineering: detailed version-aware
